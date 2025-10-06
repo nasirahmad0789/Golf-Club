@@ -1,0 +1,142 @@
+.latest-container .images{
+    display: flex;
+    margin-top: 2rem;
+    justify-content: space-between;
+}
+
+.latest-container{
+    padding:1rem 4rem;
+}
+
+.latest-container .images-part{
+    width: 49%;
+}
+
+.latest-container .images img{
+    width: 100%;
+    border-radius: 30px 30px 0 0;
+}
+
+.images div:nth-child(1) .date{
+background-image: url("./images/anna-rosar-ew-olGvgCCs-unsplash.jpg") ;
+background-size: cover;
+background-repeat: no-repeat;
+}
+
+.images div:nth-child(2) .date{
+background-image: url("./images/frederik-rosar-NDSZcCfnsbY-unsplash.jpg") ;
+background-size: cover;
+background-repeat: no-repeat;
+}
+
+.latest-container .date{
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    width: 100%;
+    height: 50vh;
+    margin-bottom: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 0;
+    border-radius: 30px;
+}
+
+.latest-container .date div{
+    width: 100%;
+    height: 7vh;
+    display: flex;
+    background-color: #394541; 
+    /* margin-top: 60vh; */
+    border-radius: 0 0 30px 30px;
+    color: white;
+}
+
+
+.latest-container .date h3{
+    background-color: #20c997;
+    display: inline-block;
+    height: 100%;
+    text-align: center;
+    width: 50%;
+    border-radius: 0 0 0 30px;
+    padding-top: 1rem;
+    font-weight: 800;
+}
+
+.latest-container .date button{
+    display: inline-block;
+    background-color: #F2CC8F;
+    height: 100%;
+    text-align: center;
+    width: 50%;
+    border-radius: 0 0 30px 0;
+    border-width: 0;
+    font-weight: 900;
+    color: white;
+
+}
+
+.latest-container .date button:hover{
+    background-color: #E07A5F;
+}
+
+
+#lorem-1{
+    padding: 1rem 0;
+    border-bottom: 1px solid rgb(212, 209, 209);
+    margin-bottom: 1rem;
+}
+
+
+.latest-container .detaile-img span{
+    width: 50%;
+    display: flex;
+    justify-content: space-between;
+}
+
+
+@media screen and (max-width:990px){
+    body header{
+        padding-top: 5rem;
+    }
+    .images{
+        flex-direction: column;
+        padding: 0;
+        align-items: center;
+    }
+
+
+    #latest_h1{
+        margin-left: 10%;
+    }
+
+    .images .images-part{
+        width: 650px;
+        margin-bottom: 3rem;
+    }
+    .date{
+        width: 100%;
+    }
+
+
+
+
+
+
+}
+
+
+@media screen and (max-width:780px){
+    .images .images-part{
+        width: 400px;
+        margin-bottom: 3rem;
+    }
+
+    .detaile-img span{
+        width: 70% !important;
+    }
+
+
+}

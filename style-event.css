@@ -1,0 +1,166 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'DM Sans', sans-serif;
+}
+
+
+#top-main{
+    /* background-color: transparent; */
+}
+
+header{
+    padding-top:2rem;
+    background:linear-gradient(to top, rgb(61, 64, 91, 1), rgb(61, 64, 91, 0)),url(./images/anna-rosar-ZxFyVBHMK-c-unsplash.jpg);
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    position:relative;
+    height:35rem;
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+}
+
+.detail_{
+    margin-left: 2rem;
+}
+
+.detail_ h1{
+    font-size: 3rem;
+    color: white;
+    margin-bottom: 2rem;
+}
+
+.detail_ button{
+    padding: 0.9rem 1.3rem;
+    background-color: #F2CC8F;
+    color: white;
+    border-radius: 30px;
+    border-width: 0;
+    font-size: 1.1rem;
+}
+
+
+.main{
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* justify-content:; */
+    /* padding-left: 20%; */
+}
+
+.main h1, .main div,.main img{
+    width: 450px;
+}
+
+.main h1{
+    padding: 2rem 0;
+}
+
+.main img{
+    border-radius: 30px;
+    margin-bottom: 2rem;
+}
+
+#p2details{
+    padding-bottom: 1rem;
+}
+
+#details{
+    padding: 3rem 5rem;
+    padding-top: 0;
+}
+
+#details h3{
+    padding-bottom: 1rem;
+}
+
+
+#time{
+    width: 400px;
+    border-radius: 30px;
+    background-color: #F4F1DE;
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+    padding:3rem 2rem;
+}
+
+
+#time-detail{
+    width: 100%;
+    display: flex;
+    /* justify-content: space-between; */
+}
+
+#time h2{
+    padding-bottom: 1rem;
+}
+
+#time span{
+    flex-grow: 1;
+}
+
+#time-map{
+    background-image: url(./images/WorldMap.svg);
+    background-size: 95%;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin-top: 4rem;
+    width: 550px;
+    display: flex;
+    justify-content: center;
+}
+
+.info-map-event{
+    width: 300px !important;
+    margin: 0 !important;
+    background-color: #3D405B;
+    border-radius: 30px;
+    display: flex;
+    flex-direction: column;
+}
+
+.address{
+    width: 100% !important;
+    display: flex !important;
+    flex-direction: column;
+    padding: 1rem;
+    
+}
+
+.address h4{
+    width: 100%;
+}
+
+@media screen and (max-width:990px){
+    body header{
+        padding-top: 5rem;
+    }
+    }
+
+@media screen and (max-width:500px){
+    .main h1, .main div,.main img{
+    width: 400px;}
+    #time{
+        width: 350px;
+    }
+        #time-map{
+        width: 450px;
+    }
+    .info-map-event{
+        width: 300px !important;
+
+
+    }
+    #details{
+        padding: 0 2rem;
+        margin-bottom: 2rem;
+    }
+    }
+
+

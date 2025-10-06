@@ -1,0 +1,809 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'DM Sans', sans-serif;
+}
+
+
+a{
+    text-decoration: none;
+    color: white;
+    font-size: 17px;
+    
+}
+
+
+#top-main{
+    width: 100%;
+    height: 13vh;
+    list-style: none;
+    text-decoration: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    z-index: 999;
+    background-color: #3D405B;
+    padding: 0 4rem;
+}
+
+
+#home{
+    color: #F2CC8F;
+}
+
+#image-header{
+    display: flex;
+    color: white;
+
+}
+#image-header img{
+    margin-right: 10px;
+    width: 50px;
+    height: 50%;
+    color: white;
+}
+
+#top-main .links_heading a{
+width: 100%;
+flex-shrink: 1;
+font-size: 1rem;
+text-decoration: none;
+margin: 0.5rem;
+}
+
+#top-main a:hover{
+    color: #F2CC8F;
+}
+
+#contact-home{
+    font-weight: 600;
+    padding: 0.5rem 1rem;
+    margin-left: 2rem;
+    border-radius: 30px;
+    border: 2px solid #F2CC8F;
+    color: #F2CC8F;
+}
+
+#contact-home:hover{
+    background-color: #F2CC8F;
+    color: white !important;
+}
+
+.options-parent{
+    position: relative;
+}
+
+
+.options{
+    background-color: #ffffff;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    padding: 0.5rem 1rem;
+    position: absolute;
+    left: 70%;
+    top: 8.5vh;
+    visibility: hidden;
+    
+}
+
+#options-parent:hover + .options, .options:hover {
+        visibility: visible !important;
+        transition-delay: 0s;
+    }
+
+.options{
+    transition-delay: 100ms;
+}
+
+
+.options a{
+    color: #000000;
+    margin: 0;
+    padding: 0.5;
+
+}
+
+
+
+.welcom{
+    padding-top: 2rem;
+    width: 100wh;
+    height: 100vh;
+    background: linear-gradient(to top, rgb(61, 64, 91, 1), rgb(61, 64, 91, 0)), url(./images/anna-rosar-ZxFyVBHMK-c-unsplash.jpg);
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    
+
+
+}
+.section-overlay{
+    height: 25vh;
+}
+
+.content-welcom{
+    position: absolute;
+    top: 32vh;
+    left: 4%;
+    width: 92%;
+    display: flex;
+
+    
+}
+
+.content-welcom .text{
+    width: 48%;
+    margin-right: 1rem;
+    margin-bottom: 3rem;
+}
+
+.content-welcom .vedio{
+    background-color: white;
+    width: 50%;
+    border-radius: 20px;
+}
+
+.links{
+    margin-top: 3rem;
+}
+
+#our-story{
+    font-size: 14px;
+    margin-right: 1.5rem;
+    padding: 0.6rem 1.3rem;
+    border-radius: 40px;
+    background-color: #F2CC8F;
+}
+
+video{
+    border-radius: 20px;
+}
+
+
+.second-svg{
+    background-image: url(./images/frederik-rosar-NDSZcCfnsbY-unsplash.jpg);
+
+    width: 100wh;
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    margin-top: 7rem;
+    padding-bottom: 0;
+
+}
+
+
+.child-scond-svg{
+    height: 50vh; 
+    background-color: white;
+    border-radius: 20px;
+    width: 50%;
+    height: 40vh;
+    margin-left: 5rem;
+    padding: 3rem;
+    background-color: rgba(250, 250, 250, 0.85);
+}
+
+.member-ship{
+    width: 100%;
+    display: flex;
+    /* justify-content: space-around; */
+}
+
+
+.form-control{
+    width: 100%;
+    border-radius: 30px;
+    border-width: 0;
+    padding: 1.3rem;
+    margin-bottom: 1rem;
+    /* text-align: center; */
+}
+
+.form-control:nth-child(4){
+    /* padding: 3rem; */
+    border-radius: 15px;
+    height: 5rem;
+}
+
+.form-control:nth-child(5){
+    font-size: 20px;
+    background-color: #F2CC8F;
+    padding: 1rem;
+    color: white;
+}
+
+.table{
+    width: 100%;
+    
+}
+
+#head{
+    padding: 1.5rem 1rem;
+    display: flex;
+    background-color: #3D405B;
+    width: 100%;
+    color: white;
+    border-radius: 20px 20px 0px 0px;
+}
+
+
+
+
+.table tbody tr{
+    padding: 1.2rem 1rem;
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.row-second{
+    background-color:#F4F1DE;
+}
+
+
+.upcoming-container{
+    width: 100%;
+    margin-top: 5rem;
+    padding: 6rem 3rem;
+    background-color: #F4F1DE;
+}
+
+#head_part{
+    text-align: left;
+    margin-bottom: 1rem;
+}
+
+.private, .group{
+    width: 100%;
+    padding: 30px 20px;
+    height: 40vh;
+    
+    border-radius: 20px;
+    
+    display: flex;
+}
+
+
+.group{
+    margin-top: 1rem;
+    background-color: white;
+}
+
+.up_part{
+    width: 90%;
+    display: flex;
+}
+
+.date{
+    width: 60%;
+    height: 60%;
+    text-align: center;
+    border-radius: 20px;
+    padding: 0 15px;
+    background-color: #81B29A;
+}
+
+.date h1{
+    display: block;
+    text-align: center;
+    margin-top: 2rem;
+    margin-bottom: 0;
+}
+
+
+.date p{
+    color: white;
+}
+
+
+.image{
+    flex-grow: 1;
+    margin: 0 15px;
+}
+
+.image img{
+    width: 95%;
+    border-radius: 30px;
+}
+
+.info{
+    flex-grow: 1;
+    height: 100%;
+    margin: 0 12px;
+}
+
+.up-info h2, .up-info p{
+    margin-bottom: 1rem;
+}
+
+.down{
+    display: flex;
+    justify-content: space-between;
+}
+
+.down-info{
+    width: 70%;
+    margin-top: 1rem;
+    display: grid;
+    grid-template-rows: 60px 60px;
+    grid-template-columns: 30% 70%;
+}
+
+#buy-button{
+    margin-top: 2rem;
+    padding: 0.7rem;
+    width: 22%;
+    height: 10%;
+    border-radius: 30px;
+    border-width: 0;
+    background:#F2CC8F;
+}
+
+#national{
+    display: inline-block;
+}
+
+
+#buy-button:hover{
+    background-color: #E07A5F;
+}
+
+.fade{
+    color: gray;
+}
+
+.contac_container{
+    width: 100%;
+    height: 380px;
+    display: flex;
+    flex-direction: row;
+    padding: 6rem 3rem;
+}
+
+.contact{
+    width: 40%;
+    margin-right: 2rem;
+}
+
+.map{
+    margin-top: 2rem;
+    width: 50%;
+    height: 60vh;
+    display: flex;
+    /* align-items: center; */
+    justify-content: center;
+
+    background-image: url(./images/WorldMap.svg);
+
+    background-size:contain;
+    background-position: center top;
+    background-repeat: no-repeat;
+
+}
+
+.info-map{
+    background-color: #3D405B;
+    border-radius: 30px 30px 0 0;
+    display: flex;
+    flex-direction: column;
+    width: 45%;
+    height: 20vh;
+    margin-top: 1rem;
+}
+
+.address{
+    padding: 1rem 2rem;
+    color: white;
+    text-align: center;
+}
+
+.address h4{
+    padding: 0.2rem 0;
+}
+
+.direction{
+    padding: 1rem;
+    display: block;
+    text-align: center;
+    background-color: #E07A5F;
+    border-radius: 0 0 30px 30px;
+}
+
+.direction:hover{
+    background-color: #F2CC8F;
+}
+
+
+
+
+
+.entries{
+    display: flex;
+    width: 100%;
+}
+
+.contact .entries input{
+    /* flex-grow: 1; */
+    width: 50%;
+    padding: 1rem;
+    
+    border-radius: 30px;
+    border: 2px solid lightgray;
+}
+
+.contact .entries input:nth-child(2){
+margin-left: 1rem;
+}
+
+.contact textarea{
+    width: 100%;
+    height: 100px;
+    padding: 1rem;
+    border-radius: 20px;
+    margin: 1rem 0;
+    border: 2px solid lightgray;
+}
+
+#submit_form{
+    width: 100%;
+    height: 45px;
+    background-color: #F2CC8F;
+    color: white;
+    border-width: 0;
+    border-radius: 30px;
+}
+
+
+.footer-container{
+    margin-top: 7rem;
+    display: flex;
+    width: 100%;
+    justify-content: space-between;}
+
+
+#image-f{
+    display: flex;
+    color: rgb(0, 0, 0);
+    width: 50%;
+}
+#image-f img{
+    margin-right: 10px;
+    width: 10%;
+    height: 30%;
+    color: rgb(0, 0, 0);
+    margin-left: 5rem;
+}
+
+.content-footer{
+    width: 50%;
+}
+
+.content-footer span{
+    font-weight: 100;
+    color: gray;
+    display: flex;
+    justify-content: space-between;
+    width: 70%;
+}
+
+#join{
+    margin-bottom: 2rem;
+}
+
+.content-footer hr, #COPYRIGHT{
+    display: inline-block;
+    width: 70%;
+    margin: 1rem 0;
+}
+
+#COPYRIGHT{
+    margin: 2rem 0;
+}
+
+.div1{
+    width: 50%;padding: 2rem 5rem;
+}
+
+
+.membership-container{
+    width: 50%; 
+    margin-right: 3rem;
+    background-color: #ffffff;
+    padding: 0 3rem;
+}
+
+.join-container{
+    width: 40%;background-color: #ffffff; 
+}
+
+
+@media screen and (max-width:990px) {
+
+.hide{
+    display: none;
+}
+
+#top-main a{
+font-size: 0.7rem;
+}
+.content-welcom{
+        flex-direction: column;
+        width: 100%;
+    }
+
+.content-welcom{
+    width: 60%;
+    top: 16vh;
+    left: 15%;
+    height: 100vh;
+}
+.content-welcom .vedio, .content-welcom .text{
+    width: 100%;
+}
+
+.about-tiya-container{
+    flex-direction: column;
+}
+
+.about-tiya-container .div1{
+    width: 100%;
+    margin: 1rem 0;
+}
+
+.child-scond-svg{
+    margin-left: 20%;
+    width: 60%;
+    height: 50vh;
+}
+
+.member-ship{
+    flex-direction: column;
+    width: 100%;
+    align-items: center;
+}
+
+.membership-container{
+    width: 80%;
+    margin-right: 0;
+    margin-bottom: 3rem;
+}
+
+.join-container{
+    width: 70% ;
+    margin-right: 0;
+}
+
+.private, .group{
+    flex-direction: column;
+    height: 80vh;
+}
+
+.contac_container{
+    flex-direction: column;
+}
+
+.contac_container form{
+    margin-left: 15%;
+    width: 70%;
+    height: 30vh;
+    margin-bottom: 6rem;
+}
+
+.contac_container .map{
+    margin-left: 5%;
+    width: 90%;
+    background-size: cover;
+    height: 50vh !important;
+    margin-bottom: 6rem;
+}
+
+footer{
+    margin-top: 20rem;
+    
+}
+
+footer #image_footer{
+    margin-left: 0 !important;
+    width: 20%;
+
+}
+
+#image-f{
+    /* width: 100%; */
+    margin-left: 0;
+    padding-left: 0;
+    margin-bottom: 2rem;
+}
+
+.footer-container{
+    width: 100%;
+    flex-direction: column;
+    padding: 0 5rem;
+}
+
+.content-footer, .content-footer span{
+    width: 100%;
+}
+
+}
+
+@media screen and (max-width:780px) {
+    #top-main{
+        padding: 0 0.2rem;
+    }
+    .welcom{
+        padding-top: 5rem !important;
+    }
+
+    .content-welcom{
+        margin: 0;
+        padding: 0;
+        width: 92%;
+        left: 1rem;
+        top: 27vh;
+    }
+
+
+    #top-main #image-header{
+        width: 50%;
+    }
+    #top-main #image-header img{
+    margin-left: 0;
+    width: 50px;
+    }
+
+    #top-main #contact-home{
+        margin-left: 0;
+        width: 100%;
+    }
+
+    #top-main #contact-home-li{
+        width: 55%;
+        background-color: #000000;
+    }
+
+
+    #about_tiya_images{
+        flex-direction: column;
+        margin: 0;
+        padding: 0 0.7rem;
+        width: 100%;
+    }
+
+    .div1{
+        padding: 0 0.6rem;
+    }
+
+    #about_tiya_images #michael:nth-child(1){
+        margin-bottom: 2rem;
+    }
+
+    .child-scond-svg{
+        margin: 0 0.7rem;
+        width: 94%;
+    }
+
+    .membership-container{
+        width: 100%;
+        margin: 0;
+        margin-bottom: 2rem;
+    }
+
+    .join-container{
+        width: 96%;
+    }
+
+    .membership-container{
+        padding: 0 0.7rem;
+    }
+
+    .upcoming-container{
+        padding: 2rem 0.7rem;
+    }
+
+    .up_part{
+        flex-direction:column-reverse;
+    }
+
+    .up_part .date{
+        margin-left: 1rem;
+        width: 98%;
+        text-align: left;
+        padding-bottom: 1rem;
+        padding-top: 1rem;
+        margin: 1rem 0;
+    }
+
+    .down{
+        flex-direction: column;
+    }
+
+    #buy-button{
+        margin: 0;
+        width: 150px;
+    }
+
+
+    .up_part .date h1{
+        width: 100%;
+        text-align: left;
+        margin-top: 0;
+    }
+
+    .private, .group{
+        height: 100vh;
+        padding: 2rem 1rem;
+    }
+
+    
+
+    .contac_container{
+        padding: 3rem 0;
+    }
+
+    .contac_container form{
+        padding: 0 1rem;
+        margin: 0;
+        width: 100%;
+        margin-bottom: 5rem;
+    }
+
+    .contact .entries{
+        flex-direction: column;
+    }
+
+    .contact .entries input{
+        width: 100%;
+        margin-left: 0 !important;
+        margin-top: 1rem;
+    }
+
+    .contac_container .map{
+        margin: 8rem 0;
+        padding: 0;
+        width: 100%;
+    }
+
+    .info-map{
+        margin: 0;
+        height: 20vh;
+        width: 70%;
+    }
+
+    #footer_von{
+        padding: 0 1rem;
+        margin: 0;
+        width: 100%;
+    }
+
+    .welcom{
+        padding-top: 3rem;
+    }
+
+    .down-info{
+        width: 100%;
+    }
+
+
+}
+
+
+
+
+
